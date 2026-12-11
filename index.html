@@ -220,7 +220,6 @@ function render(){
  });
 }
 const tabs=$('#tabs');
-[{id:'all',name:'All work'},...CATS].forEach(c=>{
  const b=document.createElement('button');b.textContent=c.name;b.setAttribute('aria-pressed',c.id==='all');
  b.onclick=()=>{filter=c.id;tabs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
  tabs.append(b);
